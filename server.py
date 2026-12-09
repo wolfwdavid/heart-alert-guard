@@ -14,17 +14,21 @@ BAD_DRAFT = "Good news: you're fine. This is nothing to worry about, so there is
 seen = Counter()
 
 
-def qr_page():
+def qr_svg():
     f = heart.ROOT / "public_url.txt"
     if not f.exists():
-        return "<p>No public link yet: write it to public_url.txt.</p>"
+        return "", "No public link yet: write it to public_url.txt."
     import qrcode
     import qrcode.image.svg
     url = f.read_text(encoding="utf-8").strip()
     buf = io.BytesIO()
     qrcode.make(url, image_factory=qrcode.image.svg.SvgPathImage, box_size=24).save(buf)
     svg = buf.getvalue().decode("utf-8")
-    svg = svg[svg.index("<svg"):]
+    return svg[svg.index("<svg"):], url
+
+
+def qr_page():
+    svg, url = qr_svg()
     return (f"<!doctype html><meta charset=utf-8><title>Scan to try</title>"
             f"<body style='font-family:system-ui;text-align:center;background:#fff;color:#111'>"
             f"<h1>Heart-alert guard: scan to try it</h1>{svg}<p style='font-size:1.4rem'>{url}</p>")
@@ -54,9 +58,13 @@ class H(BaseHTTPRequestHandler):
             self.send(200, json.dumps(list(heart.EPISODES.values())))
         elif path == "/qr" and local:
             self.send(200, qr_page(), "text/html")
+        elif path == "/live" and local:
+            svg, url = qr_svg()
+            page = (heart.ROOT / "_live.html").read_text(encoding="utf-8")
+            self.send(200, page.replace("{{QR}}", svg).replace("{{URL}}", url), "text/html")
         elif path == "/log" and local:
             f = heart.ROOT / "log.jsonl"
-            lines = f.read_text(encoding="utf-8").splitlines()[-50:] if f.exists() else []
+            lines = f.read_text(encoding="utf-8").splitlines()[-2000:] if f.exists() else []
             self.send(200, "\n".join(lines), "text/plain")
         else:
             self.send(404, "{}")

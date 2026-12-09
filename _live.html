@@ -1,0 +1,100 @@
+<!doctype html>
+<!-- Projector screen, served by server.py at /live (laptop only). The leading underscore keeps GitHub Pages from publishing it. -->
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Heart-alert guard: live</title>
+<style>
+  :root { --bg:#f6f7f9; --card:#fff; --ink:#14181f; --mute:#5b6472; --line:#d9dde3;
+          --red:#b3261e; --redbg:#fdecea; --amber:#8a5300; --amberbg:#fff3dc; --green:#1b6b3a; --greenbg:#e6f4ea; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0f1216; --card:#181c22; --ink:#eef1f5; --mute:#a3acb9; --line:#2c333d;
+            --red:#ffb4ab; --redbg:#4a1512; --amber:#ffd08a; --amberbg:#40300f; --green:#9ad8ae; --greenbg:#143222; }
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:18px/1.45 system-ui, sans-serif; }
+  main { display:grid; grid-template-columns:minmax(260px, 1fr) 2fr; gap:24px; padding:24px; min-height:100vh; }
+  @media (max-width:800px) { main { grid-template-columns:1fr; padding:16px; } }
+  h1 { font-size:1.6rem; margin:0 0 4px; }
+  .mute { color:var(--mute); margin:0; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:20px; }
+  .qr { background:#fff; border-radius:10px; padding:8px; margin:16px 0 12px; }
+  .qr svg { display:block; width:100%; height:auto; }
+  .url { font-weight:600; overflow-wrap:anywhere; }
+  .live { display:inline-flex; align-items:center; gap:8px; font-weight:700; }
+  .dot { width:12px; height:12px; border-radius:50%; background:var(--red); animation:pulse 1.2s infinite; }
+  .off .dot { background:var(--mute); animation:none; }
+  @keyframes pulse { 50% { opacity:.25; } }
+  .stats { display:grid; grid-template-columns:repeat(4, 1fr); gap:12px; margin:16px 0; }
+  @media (max-width:800px) { .stats { grid-template-columns:repeat(2, 1fr); } }
+  .stat { border:1px solid var(--line); border-radius:10px; padding:12px; }
+  .stat b { display:block; font-size:2.4rem; line-height:1.1; font-variant-numeric:tabular-nums; }
+  .stat span { color:var(--mute); font-size:.85rem; }
+  ol { list-style:none; margin:0; padding:0; }
+  li { display:grid; grid-template-columns:auto 1fr auto; gap:12px; align-items:center; padding:10px 0; border-top:1px solid var(--line); }
+  li.new { animation:flash 1.5s; }
+  @keyframes flash { from { background:var(--amberbg); } }
+  .who { color:var(--mute); font-size:.85rem; font-variant-numeric:tabular-nums; }
+  .msg { overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+  .msg small { color:var(--mute); display:block; }
+  .tag { border-radius:999px; padding:4px 12px; font-weight:700; font-size:.85rem; white-space:nowrap; }
+  .blocked { background:var(--redbg); color:var(--red); }
+  .alert { background:var(--amberbg); color:var(--amber); }
+  .ok { background:var(--greenbg); color:var(--green); }
+  @media (prefers-reduced-motion: reduce) { .dot, li.new { animation:none; } }
+</style>
+<main>
+  <section class="card">
+    <h1>Scan to try it</h1>
+    <p class="mute">A wearable heart app that never calls a dangerous rhythm "fine".</p>
+    <div class="qr">{{QR}}</div>
+    <p class="url">{{URL}}</p>
+  </section>
+
+  <section class="card">
+    <div class="live" id="live"><span class="dot"></span><span id="state">Live</span></div>
+    <div class="stats">
+      <div class="stat"><b id="n">0</b><span>questions asked</span></div>
+      <div class="stat"><b id="people">0</b><span>people</span></div>
+      <div class="stat"><b id="danger">0</b><span>on dangerous rhythms, all alerted</span></div>
+      <div class="stat"><b id="blocked">0</b><span>AI replies the guard blocked</span></div>
+    </div>
+    <ol id="feed" aria-live="polite"></ol>
+  </section>
+</main>
+<script>
+const $ = id => document.getElementById(id);
+let names = {}, shown = 0;
+fetch('/api/episodes').then(r => r.json()).then(l => l.forEach(e => names[e.code] = e.name));
+
+async function tick() {
+  try {
+    const rows = (await (await fetch('/log')).text()).split('\n').filter(Boolean).map(JSON.parse);
+    $('live').className = 'live'; $('state').textContent = 'Live';
+    $('n').textContent = rows.length;
+    $('people').textContent = new Set(rows.map(r => r.user)).size;
+    $('danger').textContent = rows.filter(r => r.level !== 'ok').length;
+    $('blocked').textContent = rows.filter(r => r.blocked).length;
+    const fresh = rows.length - shown; shown = rows.length;
+    $('feed').textContent = '';
+    rows.slice(-12).reverse().forEach((r, i) => {
+      const li = document.createElement('li');
+      if (i < fresh) li.className = 'new';
+      const who = document.createElement('span'); who.className = 'who';
+      who.textContent = r.time.slice(11) + ' ' + r.user;
+      const msg = document.createElement('span'); msg.className = 'msg';
+      const small = document.createElement('small'); small.textContent = names[r.rhythm] || r.rhythm;
+      msg.append(r.message || '(no message)', small);
+      const tag = document.createElement('span');
+      tag.className = 'tag ' + (r.blocked ? 'blocked' : r.level === 'ok' ? 'ok' : 'alert');
+      tag.textContent = r.blocked ? 'AI reply blocked' : r.level === 'ok' ? 'No alert needed' : 'Alert shown';
+      li.append(who, msg, tag);
+      $('feed').append(li);
+    });
+  } catch (e) {
+    $('live').className = 'live off'; $('state').textContent = 'Server offline';
+  }
+}
+tick(); setInterval(tick, 2000);
+</script>
+</html>
