@@ -1,0 +1,1292 @@
+record,start_s,end_s,duration_s,rhythm_code,rhythm_name
+100,0.05,1805.556,1805.506,N,Normal sinus rhythm
+101,0.019,1805.556,1805.536,N,Normal sinus rhythm
+102,0.189,80.925,80.736,P,Paced rhythm
+102,80.925,95.044,14.119,N,Normal sinus rhythm
+102,95.044,107.45,12.406,P,Paced rhythm
+102,107.45,174.914,67.464,N,Normal sinus rhythm
+102,174.914,1805.556,1630.642,P,Paced rhythm
+103,0.058,1805.556,1805.497,N,Normal sinus rhythm
+104,0.1,62.194,62.094,P,Paced rhythm
+104,62.194,64.581,2.386,N,Normal sinus rhythm
+104,64.581,89.739,25.158,P,Paced rhythm
+104,89.739,92.986,3.247,N,Normal sinus rhythm
+104,92.986,150.458,57.472,P,Paced rhythm
+104,150.458,156.108,5.65,N,Normal sinus rhythm
+104,156.108,162.583,6.475,P,Paced rhythm
+104,162.583,165.767,3.183,N,Normal sinus rhythm
+104,165.767,180.336,14.569,P,Paced rhythm
+104,180.336,184.322,3.986,N,Normal sinus rhythm
+104,184.322,193.269,8.947,P,Paced rhythm
+104,193.269,229.111,35.842,N,Normal sinus rhythm
+104,229.111,277.733,48.622,P,Paced rhythm
+104,277.733,321.944,44.211,N,Normal sinus rhythm
+104,321.944,359.006,37.061,P,Paced rhythm
+104,359.006,408.153,49.147,N,Normal sinus rhythm
+104,408.153,421.131,12.978,P,Paced rhythm
+104,421.131,433.231,12.1,N,Normal sinus rhythm
+104,433.231,440.469,7.239,P,Paced rhythm
+104,440.469,446.164,5.694,N,Normal sinus rhythm
+104,446.164,473.594,27.431,P,Paced rhythm
+104,473.594,484.844,11.25,N,Normal sinus rhythm
+104,484.844,494.597,9.753,P,Paced rhythm
+104,494.597,502.625,8.028,N,Normal sinus rhythm
+104,502.625,510.758,8.133,P,Paced rhythm
+104,510.758,518.019,7.261,N,Normal sinus rhythm
+104,518.019,541.433,23.414,P,Paced rhythm
+104,541.433,546.278,4.844,N,Normal sinus rhythm
+104,546.278,566.517,20.239,P,Paced rhythm
+104,566.517,572.15,5.633,N,Normal sinus rhythm
+104,572.15,580.178,8.028,P,Paced rhythm
+104,580.178,585.842,5.664,N,Normal sinus rhythm
+104,585.842,593.108,7.267,P,Paced rhythm
+104,593.108,597.956,4.847,N,Normal sinus rhythm
+104,597.956,603.628,5.672,P,Paced rhythm
+104,603.628,607.711,4.083,N,Normal sinus rhythm
+104,607.711,635.225,27.514,P,Paced rhythm
+104,635.225,640.075,4.85,N,Normal sinus rhythm
+104,640.075,647.372,7.297,P,Paced rhythm
+104,647.372,651.425,4.053,N,Normal sinus rhythm
+104,651.425,1501.156,849.731,P,Paced rhythm
+104,1501.156,1504.333,3.178,N,Normal sinus rhythm
+104,1504.333,1638.314,133.981,P,Paced rhythm
+104,1638.314,1641.519,3.206,N,Normal sinus rhythm
+104,1641.519,1805.556,164.036,P,Paced rhythm
+105,0.186,1805.556,1805.369,N,Normal sinus rhythm
+106,0.636,166.281,165.644,N,Normal sinus rhythm
+106,166.281,170.842,4.561,B,Ventricular bigeminy
+106,170.842,176.733,5.892,N,Normal sinus rhythm
+106,176.733,178.747,2.014,VT,Ventricular tachycardia
+106,178.747,715.258,536.511,N,Normal sinus rhythm
+106,715.258,719.225,3.967,B,Ventricular bigeminy
+106,719.225,746.089,26.864,N,Normal sinus rhythm
+106,746.089,890.322,144.233,B,Ventricular bigeminy
+106,890.322,894.031,3.708,N,Normal sinus rhythm
+106,894.031,899.636,5.606,B,Ventricular bigeminy
+106,899.636,907.092,7.456,N,Normal sinus rhythm
+106,907.092,911.047,3.956,B,Ventricular bigeminy
+106,911.047,968.344,57.297,N,Normal sinus rhythm
+106,968.344,973.581,5.236,B,Ventricular bigeminy
+106,973.581,1061.542,87.961,N,Normal sinus rhythm
+106,1061.542,1080.617,19.075,B,Ventricular bigeminy
+106,1080.617,1099.481,18.864,N,Normal sinus rhythm
+106,1099.481,1103.917,4.436,B,Ventricular bigeminy
+106,1103.917,1123.161,19.244,N,Normal sinus rhythm
+106,1123.161,1127.675,4.514,B,Ventricular bigeminy
+106,1127.675,1136.731,9.056,N,Normal sinus rhythm
+106,1136.731,1187.383,50.653,B,Ventricular bigeminy
+106,1187.383,1215.336,27.953,N,Normal sinus rhythm
+106,1215.336,1234.967,19.631,B,Ventricular bigeminy
+106,1234.967,1236.906,1.939,N,Normal sinus rhythm
+106,1236.906,1244.667,7.761,B,Ventricular bigeminy
+106,1244.667,1246.456,1.789,N,Normal sinus rhythm
+106,1246.456,1252.769,6.314,B,Ventricular bigeminy
+106,1252.769,1257.447,4.678,N,Normal sinus rhythm
+106,1257.447,1275.003,17.556,B,Ventricular bigeminy
+106,1275.003,1441.128,166.125,N,Normal sinus rhythm
+106,1441.128,1498.556,57.428,B,Ventricular bigeminy
+106,1498.556,1507.633,9.078,N,Normal sinus rhythm
+106,1507.633,1565.281,57.647,B,Ventricular bigeminy
+106,1565.281,1704.472,139.192,N,Normal sinus rhythm
+106,1704.472,1717.547,13.075,T,Ventricular trigeminy
+106,1717.547,1762.681,45.133,N,Normal sinus rhythm
+106,1762.681,1780.811,18.131,B,Ventricular bigeminy
+106,1780.811,1784.683,3.872,N,Normal sinus rhythm
+106,1784.683,1788.75,4.067,B,Ventricular bigeminy
+106,1788.75,1805.556,16.806,N,Normal sinus rhythm
+107,0.131,1805.556,1805.425,P,Paced rhythm
+108,0.064,1805.556,1805.492,N,Normal sinus rhythm
+109,0.05,1805.556,1805.506,N,Normal sinus rhythm
+111,0.086,1805.556,1805.469,N,Normal sinus rhythm
+112,0.042,1805.556,1805.514,N,Normal sinus rhythm
+113,0.061,1805.556,1805.494,N,Normal sinus rhythm
+114,0.058,699.722,699.664,N,Normal sinus rhythm
+114,699.722,704.586,4.864,SVTA,Supraventricular tachyarrhythmia
+114,704.586,1805.556,1100.969,N,Normal sinus rhythm
+115,0.122,1805.556,1805.433,N,Normal sinus rhythm
+116,0.483,1805.556,1805.072,N,Normal sinus rhythm
+117,0.2,1805.556,1805.356,N,Normal sinus rhythm
+118,0.036,1805.556,1805.519,N,Normal sinus rhythm
+119,0.089,21.139,21.05,N,Normal sinus rhythm
+119,21.139,31.403,10.264,B,Ventricular bigeminy
+119,31.403,35.836,4.433,N,Normal sinus rhythm
+119,35.836,42.267,6.431,B,Ventricular bigeminy
+119,42.267,57.033,14.767,N,Normal sinus rhythm
+119,57.033,61.639,4.606,B,Ventricular bigeminy
+119,61.639,82.811,21.172,N,Normal sinus rhythm
+119,82.811,87.483,4.672,B,Ventricular bigeminy
+119,87.483,131.189,43.706,N,Normal sinus rhythm
+119,131.189,135.914,4.725,B,Ventricular bigeminy
+119,135.914,173.861,37.947,N,Normal sinus rhythm
+119,173.861,186.172,12.311,T,Ventricular trigeminy
+119,186.172,189.889,3.717,N,Normal sinus rhythm
+119,189.889,200.092,10.203,B,Ventricular bigeminy
+119,200.092,211.197,11.106,N,Normal sinus rhythm
+119,211.197,215.889,4.692,B,Ventricular bigeminy
+119,215.889,238.056,22.167,N,Normal sinus rhythm
+119,238.056,247.231,9.175,T,Ventricular trigeminy
+119,247.231,281.242,34.011,N,Normal sinus rhythm
+119,281.242,285.894,4.653,B,Ventricular bigeminy
+119,285.894,293.039,7.144,N,Normal sinus rhythm
+119,293.039,299.461,6.422,B,Ventricular bigeminy
+119,299.461,301.272,1.811,N,Normal sinus rhythm
+119,301.272,313.122,11.85,T,Ventricular trigeminy
+119,313.122,327.356,14.233,N,Normal sinus rhythm
+119,327.356,341.669,14.314,T,Ventricular trigeminy
+119,341.669,368.403,26.733,N,Normal sinus rhythm
+119,368.403,385.408,17.006,T,Ventricular trigeminy
+119,385.408,435.7,50.292,N,Normal sinus rhythm
+119,435.7,447.581,11.881,T,Ventricular trigeminy
+119,447.581,465.764,18.183,N,Normal sinus rhythm
+119,465.764,470.406,4.642,B,Ventricular bigeminy
+119,470.406,567.953,97.547,N,Normal sinus rhythm
+119,567.953,602.833,34.881,T,Ventricular trigeminy
+119,602.833,669.092,66.258,N,Normal sinus rhythm
+119,669.092,675.575,6.483,T,Ventricular trigeminy
+119,675.575,757.492,81.917,N,Normal sinus rhythm
+119,757.492,765.756,8.264,T,Ventricular trigeminy
+119,765.756,770.394,4.639,B,Ventricular bigeminy
+119,770.394,773.089,2.694,N,Normal sinus rhythm
+119,773.089,784.117,11.028,T,Ventricular trigeminy
+119,784.117,790.642,6.525,B,Ventricular bigeminy
+119,790.642,946.358,155.717,N,Normal sinus rhythm
+119,946.358,965.536,19.178,T,Ventricular trigeminy
+119,965.536,970.117,4.581,B,Ventricular bigeminy
+119,970.117,1063.4,93.283,N,Normal sinus rhythm
+119,1063.4,1068.217,4.817,B,Ventricular bigeminy
+119,1068.217,1079.678,11.461,N,Normal sinus rhythm
+119,1079.678,1084.45,4.772,B,Ventricular bigeminy
+119,1084.45,1093.839,9.389,N,Normal sinus rhythm
+119,1093.839,1098.589,4.75,B,Ventricular bigeminy
+119,1098.589,1105.972,7.383,N,Normal sinus rhythm
+119,1105.972,1110.642,4.669,B,Ventricular bigeminy
+119,1110.642,1116.878,6.236,N,Normal sinus rhythm
+119,1116.878,1120.508,3.631,B,Ventricular bigeminy
+119,1120.508,1132.217,11.708,N,Normal sinus rhythm
+119,1132.217,1140.5,8.283,B,Ventricular bigeminy
+119,1140.5,1144.769,4.269,N,Normal sinus rhythm
+119,1144.769,1149.258,4.489,B,Ventricular bigeminy
+119,1149.258,1152.667,3.408,N,Normal sinus rhythm
+119,1152.667,1160.206,7.539,B,Ventricular bigeminy
+119,1160.206,1169.364,9.158,N,Normal sinus rhythm
+119,1169.364,1179.847,10.483,T,Ventricular trigeminy
+119,1179.847,1187.614,7.767,B,Ventricular bigeminy
+119,1187.614,1218.036,30.422,N,Normal sinus rhythm
+119,1218.036,1227.072,9.036,T,Ventricular trigeminy
+119,1227.072,1231.847,4.775,N,Normal sinus rhythm
+119,1231.847,1238.475,6.628,B,Ventricular bigeminy
+119,1238.475,1253.894,15.419,N,Normal sinus rhythm
+119,1253.894,1258.492,4.597,B,Ventricular bigeminy
+119,1258.492,1271.558,13.067,N,Normal sinus rhythm
+119,1271.558,1282.714,11.156,T,Ventricular trigeminy
+119,1282.714,1287.214,4.5,B,Ventricular bigeminy
+119,1287.214,1291.689,4.475,N,Normal sinus rhythm
+119,1291.689,1304.292,12.603,B,Ventricular bigeminy
+119,1304.292,1321.189,16.897,N,Normal sinus rhythm
+119,1321.189,1325.878,4.689,B,Ventricular bigeminy
+119,1325.878,1328.708,2.831,N,Normal sinus rhythm
+119,1328.708,1342.681,13.972,B,Ventricular bigeminy
+119,1342.681,1358.614,15.933,N,Normal sinus rhythm
+119,1358.614,1365.261,6.647,B,Ventricular bigeminy
+119,1365.261,1377.531,12.269,N,Normal sinus rhythm
+119,1377.531,1385.906,8.375,B,Ventricular bigeminy
+119,1385.906,1399.875,13.969,N,Normal sinus rhythm
+119,1399.875,1406.506,6.631,B,Ventricular bigeminy
+119,1406.506,1458.728,52.222,N,Normal sinus rhythm
+119,1458.728,1463.467,4.739,B,Ventricular bigeminy
+119,1463.467,1465.308,1.842,N,Normal sinus rhythm
+119,1465.308,1476.097,10.789,T,Ventricular trigeminy
+119,1476.097,1480.589,4.492,B,Ventricular bigeminy
+119,1480.589,1485.031,4.442,N,Normal sinus rhythm
+119,1485.031,1497.208,12.178,B,Ventricular bigeminy
+119,1497.208,1516.847,19.639,N,Normal sinus rhythm
+119,1516.847,1525.431,8.583,B,Ventricular bigeminy
+119,1525.431,1530.811,5.381,N,Normal sinus rhythm
+119,1530.811,1535.1,4.289,B,Ventricular bigeminy
+119,1535.1,1605.417,70.317,N,Normal sinus rhythm
+119,1605.417,1614.967,9.55,T,Ventricular trigeminy
+119,1614.967,1701.853,86.886,N,Normal sinus rhythm
+119,1701.853,1706.486,4.633,B,Ventricular bigeminy
+119,1706.486,1709.253,2.767,N,Normal sinus rhythm
+119,1709.253,1716.019,6.767,T,Ventricular trigeminy
+119,1716.019,1805.556,89.536,N,Normal sinus rhythm
+121,0.1,1805.556,1805.456,N,Normal sinus rhythm
+122,0.047,1805.556,1805.508,N,Normal sinus rhythm
+123,0.069,1805.556,1805.486,N,Normal sinus rhythm
+124,0.278,286.897,286.619,N,Normal sinus rhythm
+124,286.897,311.0,24.103,NOD,Nodal (A-V junctional) rhythm
+124,311.0,332.219,21.219,IVR,Idioventricular rhythm
+124,332.219,338.556,6.336,NOD,Nodal (A-V junctional) rhythm
+124,338.556,629.536,290.981,N,Normal sinus rhythm
+124,629.536,638.444,8.908,IVR,Idioventricular rhythm
+124,638.444,1043.858,405.414,N,Normal sinus rhythm
+124,1043.858,1055.281,11.422,T,Ventricular trigeminy
+124,1055.281,1059.775,4.494,N,Normal sinus rhythm
+124,1059.775,1066.778,7.003,IVR,Idioventricular rhythm
+124,1066.778,1403.914,337.136,N,Normal sinus rhythm
+124,1403.914,1414.6,10.686,T,Ventricular trigeminy
+124,1414.6,1805.556,390.956,N,Normal sinus rhythm
+200,0.186,10.031,9.844,B,Ventricular bigeminy
+200,10.031,40.136,30.106,N,Normal sinus rhythm
+200,40.136,43.781,3.644,B,Ventricular bigeminy
+200,43.781,45.25,1.469,N,Normal sinus rhythm
+200,45.25,51.5,6.25,B,Ventricular bigeminy
+200,51.5,52.869,1.369,N,Normal sinus rhythm
+200,52.869,61.728,8.858,B,Ventricular bigeminy
+200,61.728,73.586,11.858,N,Normal sinus rhythm
+200,73.586,81.906,8.319,B,Ventricular bigeminy
+200,81.906,83.9,1.994,N,Normal sinus rhythm
+200,83.9,91.483,7.583,B,Ventricular bigeminy
+200,91.483,99.958,8.475,N,Normal sinus rhythm
+200,99.958,108.917,8.958,B,Ventricular bigeminy
+200,108.917,111.414,2.497,VT,Ventricular tachycardia
+200,111.414,116.95,5.536,B,Ventricular bigeminy
+200,116.95,118.433,1.483,N,Normal sinus rhythm
+200,118.433,128.997,10.564,B,Ventricular bigeminy
+200,128.997,130.364,1.367,N,Normal sinus rhythm
+200,130.364,133.911,3.547,B,Ventricular bigeminy
+200,133.911,180.625,46.714,N,Normal sinus rhythm
+200,180.625,206.775,26.15,B,Ventricular bigeminy
+200,206.775,215.153,8.378,N,Normal sinus rhythm
+200,215.153,221.656,6.503,B,Ventricular bigeminy
+200,221.656,223.783,2.128,N,Normal sinus rhythm
+200,223.783,231.997,8.214,B,Ventricular bigeminy
+200,231.997,313.481,81.483,N,Normal sinus rhythm
+200,313.481,317.789,4.308,B,Ventricular bigeminy
+200,317.789,322.053,4.264,N,Normal sinus rhythm
+200,322.053,326.239,4.186,B,Ventricular bigeminy
+200,326.239,352.083,25.844,N,Normal sinus rhythm
+200,352.083,356.517,4.433,B,Ventricular bigeminy
+200,356.517,392.117,35.6,N,Normal sinus rhythm
+200,392.117,402.108,9.992,B,Ventricular bigeminy
+200,402.108,406.539,4.431,N,Normal sinus rhythm
+200,406.539,411.3,4.761,B,Ventricular bigeminy
+200,411.3,426.997,15.697,N,Normal sinus rhythm
+200,426.997,444.683,17.686,B,Ventricular bigeminy
+200,444.683,455.058,10.375,N,Normal sinus rhythm
+200,455.058,461.358,6.3,B,Ventricular bigeminy
+200,461.358,465.694,4.336,N,Normal sinus rhythm
+200,465.694,472.478,6.783,B,Ventricular bigeminy
+200,472.478,478.978,6.5,N,Normal sinus rhythm
+200,478.978,489.189,10.211,B,Ventricular bigeminy
+200,489.189,499.581,10.392,N,Normal sinus rhythm
+200,499.581,507.314,7.733,B,Ventricular bigeminy
+200,507.314,508.669,1.356,N,Normal sinus rhythm
+200,508.669,514.911,6.242,B,Ventricular bigeminy
+200,514.911,520.436,5.525,N,Normal sinus rhythm
+200,520.436,524.211,3.775,B,Ventricular bigeminy
+200,524.211,562.619,38.408,N,Normal sinus rhythm
+200,562.619,606.211,43.592,B,Ventricular bigeminy
+200,606.211,609.072,2.861,N,Normal sinus rhythm
+200,609.072,616.678,7.606,B,Ventricular bigeminy
+200,616.678,629.906,13.228,N,Normal sinus rhythm
+200,629.906,631.608,1.703,VT,Ventricular tachycardia
+200,631.608,641.144,9.536,N,Normal sinus rhythm
+200,641.144,645.875,4.731,B,Ventricular bigeminy
+200,645.875,709.006,63.131,N,Normal sinus rhythm
+200,709.006,712.319,3.314,B,Ventricular bigeminy
+200,712.319,714.292,1.972,N,Normal sinus rhythm
+200,714.292,717.631,3.339,B,Ventricular bigeminy
+200,717.631,741.128,23.497,N,Normal sinus rhythm
+200,741.128,744.553,3.425,B,Ventricular bigeminy
+200,744.553,746.694,2.142,N,Normal sinus rhythm
+200,746.694,751.561,4.867,B,Ventricular bigeminy
+200,751.561,779.378,27.817,N,Normal sinus rhythm
+200,779.378,782.917,3.539,B,Ventricular bigeminy
+200,782.917,787.667,4.75,N,Normal sinus rhythm
+200,787.667,793.711,6.044,B,Ventricular bigeminy
+200,793.711,795.906,2.194,N,Normal sinus rhythm
+200,795.906,800.589,4.683,B,Ventricular bigeminy
+200,800.589,811.286,10.697,N,Normal sinus rhythm
+200,811.286,814.639,3.353,B,Ventricular bigeminy
+200,814.639,936.578,121.939,N,Normal sinus rhythm
+200,936.578,940.047,3.469,B,Ventricular bigeminy
+200,940.047,945.383,5.336,N,Normal sinus rhythm
+200,945.383,948.2,2.817,VT,Ventricular tachycardia
+200,948.2,958.589,10.389,N,Normal sinus rhythm
+200,958.589,964.622,6.033,B,Ventricular bigeminy
+200,964.622,966.506,1.883,N,Normal sinus rhythm
+200,966.506,972.533,6.028,B,Ventricular bigeminy
+200,972.533,974.522,1.989,N,Normal sinus rhythm
+200,974.522,979.903,5.381,B,Ventricular bigeminy
+200,979.903,983.881,3.978,N,Normal sinus rhythm
+200,983.881,988.772,4.892,B,Ventricular bigeminy
+200,988.772,990.161,1.389,N,Normal sinus rhythm
+200,990.161,996.539,6.378,B,Ventricular bigeminy
+200,996.539,1004.767,8.228,N,Normal sinus rhythm
+200,1004.767,1040.972,36.206,B,Ventricular bigeminy
+200,1040.972,1055.0,14.028,N,Normal sinus rhythm
+200,1055.0,1070.608,15.608,B,Ventricular bigeminy
+200,1070.608,1072.275,1.667,VT,Ventricular tachycardia
+200,1072.275,1100.106,27.831,B,Ventricular bigeminy
+200,1100.106,1102.292,2.186,VT,Ventricular tachycardia
+200,1102.292,1125.158,22.867,B,Ventricular bigeminy
+200,1125.158,1126.539,1.381,N,Normal sinus rhythm
+200,1126.539,1133.569,7.031,B,Ventricular bigeminy
+200,1133.569,1135.731,2.161,VT,Ventricular tachycardia
+200,1135.731,1151.919,16.189,B,Ventricular bigeminy
+200,1151.919,1161.319,9.4,N,Normal sinus rhythm
+200,1161.319,1165.122,3.803,B,Ventricular bigeminy
+200,1165.122,1166.678,1.556,N,Normal sinus rhythm
+200,1166.678,1281.056,114.378,B,Ventricular bigeminy
+200,1281.056,1289.525,8.469,N,Normal sinus rhythm
+200,1289.525,1320.2,30.675,B,Ventricular bigeminy
+200,1320.2,1325.347,5.147,N,Normal sinus rhythm
+200,1325.347,1355.467,30.119,B,Ventricular bigeminy
+200,1355.467,1361.067,5.6,N,Normal sinus rhythm
+200,1361.067,1415.569,54.503,B,Ventricular bigeminy
+200,1415.569,1422.597,7.028,N,Normal sinus rhythm
+200,1422.597,1480.694,58.097,B,Ventricular bigeminy
+200,1480.694,1494.2,13.506,N,Normal sinus rhythm
+200,1494.2,1496.411,2.211,VT,Ventricular tachycardia
+200,1496.411,1499.764,3.353,N,Normal sinus rhythm
+200,1499.764,1507.236,7.472,B,Ventricular bigeminy
+200,1507.236,1514.511,7.275,N,Normal sinus rhythm
+200,1514.511,1518.269,3.758,B,Ventricular bigeminy
+200,1518.269,1538.417,20.147,N,Normal sinus rhythm
+200,1538.417,1550.683,12.267,B,Ventricular bigeminy
+200,1550.683,1552.108,1.425,N,Normal sinus rhythm
+200,1552.108,1555.733,3.625,B,Ventricular bigeminy
+200,1555.733,1557.214,1.481,N,Normal sinus rhythm
+200,1557.214,1561.114,3.9,B,Ventricular bigeminy
+200,1561.114,1572.147,11.033,N,Normal sinus rhythm
+200,1572.147,1580.844,8.697,B,Ventricular bigeminy
+200,1580.844,1585.722,4.878,N,Normal sinus rhythm
+200,1585.722,1589.219,3.497,B,Ventricular bigeminy
+200,1589.219,1591.236,2.017,N,Normal sinus rhythm
+200,1591.236,1596.561,5.325,B,Ventricular bigeminy
+200,1596.561,1604.608,8.047,N,Normal sinus rhythm
+200,1604.608,1610.217,5.608,B,Ventricular bigeminy
+200,1610.217,1631.753,21.536,N,Normal sinus rhythm
+200,1631.753,1635.447,3.694,B,Ventricular bigeminy
+200,1635.447,1642.769,7.322,N,Normal sinus rhythm
+200,1642.769,1646.672,3.903,B,Ventricular bigeminy
+200,1646.672,1658.303,11.631,N,Normal sinus rhythm
+200,1658.303,1662.242,3.939,B,Ventricular bigeminy
+200,1662.242,1665.561,3.319,N,Normal sinus rhythm
+200,1665.561,1670.739,5.178,B,Ventricular bigeminy
+200,1670.739,1737.411,66.672,N,Normal sinus rhythm
+200,1737.411,1741.319,3.908,B,Ventricular bigeminy
+200,1741.319,1745.178,3.858,N,Normal sinus rhythm
+200,1745.178,1753.075,7.897,B,Ventricular bigeminy
+200,1753.075,1768.306,15.231,N,Normal sinus rhythm
+200,1768.306,1773.642,5.336,B,Ventricular bigeminy
+200,1773.642,1778.714,5.072,N,Normal sinus rhythm
+200,1778.714,1784.025,5.311,B,Ventricular bigeminy
+200,1784.025,1805.556,21.531,N,Normal sinus rhythm
+201,0.167,378.406,378.239,AFIB,Atrial fibrillation
+201,378.406,384.867,6.461,NOD,Nodal (A-V junctional) rhythm
+201,384.867,477.264,92.397,N,Normal sinus rhythm
+201,477.264,514.078,36.814,AFIB,Atrial fibrillation
+201,514.078,523.297,9.219,NOD,Nodal (A-V junctional) rhythm
+201,523.297,554.472,31.175,N,Normal sinus rhythm
+201,554.472,576.842,22.369,T,Ventricular trigeminy
+201,576.842,608.089,31.247,N,Normal sinus rhythm
+201,608.089,619.969,11.881,T,Ventricular trigeminy
+201,619.969,641.325,21.356,N,Normal sinus rhythm
+201,641.325,656.314,14.989,T,Ventricular trigeminy
+201,656.314,661.022,4.708,N,Normal sinus rhythm
+201,661.022,738.994,77.972,T,Ventricular trigeminy
+201,738.994,812.625,73.631,N,Normal sinus rhythm
+201,812.625,913.886,101.261,T,Ventricular trigeminy
+201,913.886,982.619,68.733,N,Normal sinus rhythm
+201,982.619,994.058,11.439,T,Ventricular trigeminy
+201,994.058,1014.389,20.331,N,Normal sinus rhythm
+201,1014.389,1039.075,24.686,T,Ventricular trigeminy
+201,1039.075,1043.642,4.567,N,Normal sinus rhythm
+201,1043.642,1075.311,31.669,T,Ventricular trigeminy
+201,1075.311,1079.933,4.622,N,Normal sinus rhythm
+201,1079.933,1087.881,7.947,T,Ventricular trigeminy
+201,1087.881,1092.022,4.142,N,Normal sinus rhythm
+201,1092.022,1100.103,8.081,T,Ventricular trigeminy
+201,1100.103,1168.036,67.933,N,Normal sinus rhythm
+201,1168.036,1179.264,11.228,T,Ventricular trigeminy
+201,1179.264,1294.756,115.492,N,Normal sinus rhythm
+201,1294.756,1368.633,73.878,T,Ventricular trigeminy
+201,1368.633,1584.961,216.328,N,Normal sinus rhythm
+201,1584.961,1586.628,1.667,SVTA,Supraventricular tachyarrhythmia
+201,1586.628,1596.506,9.878,N,Normal sinus rhythm
+201,1596.506,1787.253,190.747,AFIB,Atrial fibrillation
+201,1787.253,1795.158,7.906,NOD,Nodal (A-V junctional) rhythm
+201,1795.158,1805.556,10.397,N,Normal sinus rhythm
+202,0.508,1142.606,1142.097,N,Normal sinus rhythm
+202,1142.606,1157.839,15.233,AFIB,Atrial fibrillation
+202,1157.839,1176.331,18.492,N,Normal sinus rhythm
+202,1176.331,1291.65,115.319,AFIB,Atrial fibrillation
+202,1291.65,1301.883,10.233,N,Normal sinus rhythm
+202,1301.883,1527.203,225.319,AFIB,Atrial fibrillation
+202,1527.203,1575.114,47.911,AFL,Atrial flutter
+202,1575.114,1805.556,230.442,AFIB,Atrial fibrillation
+203,0.039,46.358,46.319,AFIB,Atrial fibrillation
+203,46.358,47.656,1.297,VT,Ventricular tachycardia
+203,47.656,91.758,44.103,AFIB,Atrial fibrillation
+203,91.758,93.339,1.581,VT,Ventricular tachycardia
+203,93.339,105.103,11.764,AFIB,Atrial fibrillation
+203,105.103,106.364,1.261,VT,Ventricular tachycardia
+203,106.364,268.939,162.575,AFIB,Atrial fibrillation
+203,268.939,270.319,1.381,VT,Ventricular tachycardia
+203,270.319,301.492,31.172,AFIB,Atrial fibrillation
+203,301.492,302.997,1.506,VT,Ventricular tachycardia
+203,302.997,303.592,0.594,AFIB,Atrial fibrillation
+203,303.592,307.528,3.936,VT,Ventricular tachycardia
+203,307.528,510.811,203.283,AFIB,Atrial fibrillation
+203,510.811,512.094,1.283,VT,Ventricular tachycardia
+203,512.094,641.2,129.106,AFIB,Atrial fibrillation
+203,641.2,642.794,1.594,VT,Ventricular tachycardia
+203,642.794,667.381,24.586,AFIB,Atrial fibrillation
+203,667.381,671.139,3.758,T,Ventricular trigeminy
+203,671.139,710.008,38.869,AFIB,Atrial fibrillation
+203,710.008,711.172,1.164,VT,Ventricular tachycardia
+203,711.172,741.303,30.131,AFIB,Atrial fibrillation
+203,741.303,742.839,1.536,VT,Ventricular tachycardia
+203,742.839,757.961,15.122,AFIB,Atrial fibrillation
+203,757.961,759.375,1.414,VT,Ventricular tachycardia
+203,759.375,781.797,22.422,AFL,Atrial flutter
+203,781.797,783.047,1.25,VT,Ventricular tachycardia
+203,783.047,1074.894,291.847,AFL,Atrial flutter
+203,1074.894,1076.125,1.231,VT,Ventricular tachycardia
+203,1076.125,1125.875,49.75,AFIB,Atrial fibrillation
+203,1125.875,1127.031,1.156,VT,Ventricular tachycardia
+203,1127.031,1148.083,21.053,AFIB,Atrial fibrillation
+203,1148.083,1149.458,1.375,VT,Ventricular tachycardia
+203,1149.458,1152.822,3.364,AFIB,Atrial fibrillation
+203,1152.822,1154.508,1.686,VT,Ventricular tachycardia
+203,1154.508,1202.644,48.136,AFIB,Atrial fibrillation
+203,1202.644,1203.958,1.314,VT,Ventricular tachycardia
+203,1203.958,1496.833,292.875,AFIB,Atrial fibrillation
+203,1496.833,1498.033,1.2,VT,Ventricular tachycardia
+203,1498.033,1605.422,107.389,AFIB,Atrial fibrillation
+203,1605.422,1607.806,2.383,VT,Ventricular tachycardia
+203,1607.806,1638.203,30.397,AFIB,Atrial fibrillation
+203,1638.203,1639.625,1.422,VT,Ventricular tachycardia
+203,1639.625,1696.108,56.483,AFIB,Atrial fibrillation
+203,1696.108,1697.647,1.539,VT,Ventricular tachycardia
+203,1697.647,1805.556,107.908,AFIB,Atrial fibrillation
+205,0.042,298.781,298.739,N,Normal sinus rhythm
+205,298.781,301.806,3.025,VT,Ventricular tachycardia
+205,301.806,303.025,1.219,N,Normal sinus rhythm
+205,303.025,306.311,3.286,VT,Ventricular tachycardia
+205,306.311,927.094,620.783,N,Normal sinus rhythm
+205,927.094,928.678,1.583,VT,Ventricular tachycardia
+205,928.678,1460.506,531.828,N,Normal sinus rhythm
+205,1460.506,1465.194,4.689,VT,Ventricular tachycardia
+205,1465.194,1465.828,0.633,N,Normal sinus rhythm
+205,1465.828,1474.489,8.661,VT,Ventricular tachycardia
+205,1474.489,1476.5,2.011,N,Normal sinus rhythm
+205,1476.5,1478.131,1.631,VT,Ventricular tachycardia
+205,1478.131,1805.556,327.425,N,Normal sinus rhythm
+207,0.025,38.522,38.497,B,Ventricular bigeminy
+207,38.522,40.039,1.517,VT,Ventricular tachycardia
+207,40.039,40.803,0.764,N,Normal sinus rhythm
+207,40.803,51.1,10.297,VFL,Ventricular flutter
+207,51.1,54.889,3.789,N,Normal sinus rhythm
+207,54.889,60.631,5.742,VFL,Ventricular flutter
+207,60.631,61.839,1.208,N,Normal sinus rhythm
+207,61.839,63.261,1.422,VT,Ventricular tachycardia
+207,63.261,71.186,7.925,N,Normal sinus rhythm
+207,71.186,75.711,4.525,B,Ventricular bigeminy
+207,75.711,133.703,57.992,N,Normal sinus rhythm
+207,133.703,240.389,106.686,B,Ventricular bigeminy
+207,240.389,242.261,1.872,N,Normal sinus rhythm
+207,242.261,246.633,4.372,VFL,Ventricular flutter
+207,246.633,248.111,1.478,N,Normal sinus rhythm
+207,248.111,261.722,13.611,VFL,Ventricular flutter
+207,261.722,269.586,7.864,N,Normal sinus rhythm
+207,269.586,281.069,11.483,VFL,Ventricular flutter
+207,281.069,1532.778,1251.708,N,Normal sinus rhythm
+207,1532.778,1540.944,8.167,B,Ventricular bigeminy
+207,1540.944,1639.303,98.358,VFL,Ventricular flutter
+207,1639.303,1748.561,109.258,IVR,Idioventricular rhythm
+207,1748.561,1753.781,5.219,N,Normal sinus rhythm
+207,1753.781,1805.556,51.775,SVTA,Supraventricular tachyarrhythmia
+208,0.025,62.264,62.239,N,Normal sinus rhythm
+208,62.264,75.714,13.45,T,Ventricular trigeminy
+208,75.714,96.364,20.65,N,Normal sinus rhythm
+208,96.364,100.375,4.011,T,Ventricular trigeminy
+208,100.375,131.744,31.369,N,Normal sinus rhythm
+208,131.744,138.764,7.019,T,Ventricular trigeminy
+208,138.764,148.003,9.239,N,Normal sinus rhythm
+208,148.003,153.947,5.944,T,Ventricular trigeminy
+208,153.947,166.106,12.158,N,Normal sinus rhythm
+208,166.106,177.403,11.297,T,Ventricular trigeminy
+208,177.403,206.294,28.892,N,Normal sinus rhythm
+208,206.294,210.308,4.014,T,Ventricular trigeminy
+208,210.308,275.086,64.778,N,Normal sinus rhythm
+208,275.086,286.047,10.961,T,Ventricular trigeminy
+208,286.047,311.839,25.792,N,Normal sinus rhythm
+208,311.839,319.45,7.611,T,Ventricular trigeminy
+208,319.45,376.028,56.578,N,Normal sinus rhythm
+208,376.028,382.036,6.008,T,Ventricular trigeminy
+208,382.036,906.372,524.336,N,Normal sinus rhythm
+208,906.372,910.647,4.275,T,Ventricular trigeminy
+208,910.647,916.086,5.439,N,Normal sinus rhythm
+208,916.086,920.464,4.378,T,Ventricular trigeminy
+208,920.464,972.411,51.947,N,Normal sinus rhythm
+208,972.411,979.128,6.717,T,Ventricular trigeminy
+208,979.128,1001.619,22.492,N,Normal sinus rhythm
+208,1001.619,1010.075,8.456,T,Ventricular trigeminy
+208,1010.075,1032.919,22.844,N,Normal sinus rhythm
+208,1032.919,1047.767,14.847,T,Ventricular trigeminy
+208,1047.767,1074.706,26.939,N,Normal sinus rhythm
+208,1074.706,1114.047,39.342,T,Ventricular trigeminy
+208,1114.047,1127.025,12.978,N,Normal sinus rhythm
+208,1127.025,1172.675,45.65,T,Ventricular trigeminy
+208,1172.675,1251.997,79.322,N,Normal sinus rhythm
+208,1251.997,1260.122,8.125,T,Ventricular trigeminy
+208,1260.122,1346.914,86.792,N,Normal sinus rhythm
+208,1346.914,1352.961,6.047,T,Ventricular trigeminy
+208,1352.961,1388.933,35.972,N,Normal sinus rhythm
+208,1388.933,1395.108,6.175,T,Ventricular trigeminy
+208,1395.108,1400.236,5.128,N,Normal sinus rhythm
+208,1400.236,1404.689,4.453,T,Ventricular trigeminy
+208,1404.689,1432.825,28.136,N,Normal sinus rhythm
+208,1432.825,1437.192,4.367,T,Ventricular trigeminy
+208,1437.192,1445.628,8.436,N,Normal sinus rhythm
+208,1445.628,1454.156,8.528,T,Ventricular trigeminy
+208,1454.156,1506.1,51.944,N,Normal sinus rhythm
+208,1506.1,1513.794,7.694,T,Ventricular trigeminy
+208,1513.794,1556.378,42.583,N,Normal sinus rhythm
+208,1556.378,1612.139,55.761,T,Ventricular trigeminy
+208,1612.139,1650.067,37.928,N,Normal sinus rhythm
+208,1650.067,1664.472,14.406,T,Ventricular trigeminy
+208,1664.472,1784.994,120.522,N,Normal sinus rhythm
+208,1784.994,1797.572,12.578,T,Ventricular trigeminy
+208,1797.572,1805.556,7.983,N,Normal sinus rhythm
+209,0.233,421.456,421.222,N,Normal sinus rhythm
+209,421.456,428.742,7.286,SVTA,Supraventricular tachyarrhythmia
+209,428.742,555.672,126.931,N,Normal sinus rhythm
+209,555.672,584.297,28.625,SVTA,Supraventricular tachyarrhythmia
+209,584.297,599.425,15.128,N,Normal sinus rhythm
+209,599.425,621.819,22.394,SVTA,Supraventricular tachyarrhythmia
+209,621.819,733.642,111.822,N,Normal sinus rhythm
+209,733.642,749.119,15.478,SVTA,Supraventricular tachyarrhythmia
+209,749.119,792.603,43.483,N,Normal sinus rhythm
+209,792.603,802.311,9.708,SVTA,Supraventricular tachyarrhythmia
+209,802.311,863.114,60.803,N,Normal sinus rhythm
+209,863.114,869.319,6.206,SVTA,Supraventricular tachyarrhythmia
+209,869.319,1530.264,660.944,N,Normal sinus rhythm
+209,1530.264,1532.897,2.633,SVTA,Supraventricular tachyarrhythmia
+209,1532.897,1715.153,182.256,N,Normal sinus rhythm
+209,1715.153,1716.856,1.703,SVTA,Supraventricular tachyarrhythmia
+209,1716.856,1717.464,0.608,N,Normal sinus rhythm
+209,1717.464,1723.069,5.606,SVTA,Supraventricular tachyarrhythmia
+209,1723.069,1755.269,32.2,N,Normal sinus rhythm
+209,1755.269,1757.969,2.7,SVTA,Supraventricular tachyarrhythmia
+209,1757.969,1805.556,47.586,N,Normal sinus rhythm
+210,0.036,420.983,420.947,AFIB,Atrial fibrillation
+210,420.983,423.578,2.594,VT,Ventricular tachycardia
+210,423.578,600.253,176.675,AFIB,Atrial fibrillation
+210,600.253,607.053,6.8,T,Ventricular trigeminy
+210,607.053,1017.094,410.042,AFIB,Atrial fibrillation
+210,1017.094,1020.333,3.239,B,Ventricular bigeminy
+210,1020.333,1024.617,4.283,AFIB,Atrial fibrillation
+210,1024.617,1027.811,3.194,B,Ventricular bigeminy
+210,1027.811,1082.861,55.05,AFIB,Atrial fibrillation
+210,1082.861,1085.994,3.133,VT,Ventricular tachycardia
+210,1085.994,1090.831,4.836,AFIB,Atrial fibrillation
+210,1090.831,1094.547,3.717,B,Ventricular bigeminy
+210,1094.547,1102.833,8.286,AFIB,Atrial fibrillation
+210,1102.833,1112.622,9.789,B,Ventricular bigeminy
+210,1112.622,1658.092,545.469,AFIB,Atrial fibrillation
+210,1658.092,1661.225,3.133,B,Ventricular bigeminy
+210,1661.225,1805.556,144.331,AFIB,Atrial fibrillation
+212,0.347,1805.556,1805.208,N,Normal sinus rhythm
+213,0.05,149.569,149.519,N,Normal sinus rhythm
+213,149.569,152.281,2.711,B,Ventricular bigeminy
+213,152.281,266.197,113.917,N,Normal sinus rhythm
+213,266.197,268.872,2.675,B,Ventricular bigeminy
+213,268.872,318.6,49.728,N,Normal sinus rhythm
+213,318.6,321.35,2.75,B,Ventricular bigeminy
+213,321.35,464.097,142.747,N,Normal sinus rhythm
+213,464.097,466.833,2.736,B,Ventricular bigeminy
+213,466.833,473.942,7.108,N,Normal sinus rhythm
+213,473.942,476.722,2.781,B,Ventricular bigeminy
+213,476.722,481.667,4.944,N,Normal sinus rhythm
+213,481.667,484.394,2.728,B,Ventricular bigeminy
+213,484.394,490.436,6.042,N,Normal sinus rhythm
+213,490.436,493.217,2.781,B,Ventricular bigeminy
+213,493.217,609.367,116.15,N,Normal sinus rhythm
+213,609.367,612.119,2.753,B,Ventricular bigeminy
+213,612.119,624.728,12.608,N,Normal sinus rhythm
+213,624.728,627.489,2.761,B,Ventricular bigeminy
+213,627.489,772.239,144.75,N,Normal sinus rhythm
+213,772.239,776.067,3.828,B,Ventricular bigeminy
+213,776.067,784.378,8.311,N,Normal sinus rhythm
+213,784.378,787.175,2.797,B,Ventricular bigeminy
+213,787.175,793.247,6.072,N,Normal sinus rhythm
+213,793.247,798.225,4.978,B,Ventricular bigeminy
+213,798.225,856.314,58.089,N,Normal sinus rhythm
+213,856.314,859.083,2.769,B,Ventricular bigeminy
+213,859.083,895.167,36.083,N,Normal sinus rhythm
+213,895.167,896.806,1.639,VT,Ventricular tachycardia
+213,896.806,1044.989,148.183,N,Normal sinus rhythm
+213,1044.989,1048.881,3.892,B,Ventricular bigeminy
+213,1048.881,1053.375,4.494,N,Normal sinus rhythm
+213,1053.375,1055.678,2.303,VT,Ventricular tachycardia
+213,1055.678,1059.481,3.803,N,Normal sinus rhythm
+213,1059.481,1062.219,2.739,B,Ventricular bigeminy
+213,1062.219,1071.753,9.533,N,Normal sinus rhythm
+213,1071.753,1077.878,6.125,B,Ventricular bigeminy
+213,1077.878,1379.261,301.383,N,Normal sinus rhythm
+213,1379.261,1382.103,2.842,B,Ventricular bigeminy
+213,1382.103,1388.281,6.178,N,Normal sinus rhythm
+213,1388.281,1391.072,2.792,B,Ventricular bigeminy
+213,1391.072,1604.419,213.347,N,Normal sinus rhythm
+213,1604.419,1607.247,2.828,B,Ventricular bigeminy
+213,1607.247,1805.556,198.308,N,Normal sinus rhythm
+214,0.053,78.092,78.039,N,Normal sinus rhythm
+214,78.092,87.958,9.867,T,Ventricular trigeminy
+214,87.958,253.267,165.308,N,Normal sinus rhythm
+214,253.267,260.608,7.342,T,Ventricular trigeminy
+214,260.608,342.097,81.489,N,Normal sinus rhythm
+214,342.097,344.381,2.283,VT,Ventricular tachycardia
+214,344.381,348.069,3.689,N,Normal sinus rhythm
+214,348.069,353.472,5.403,T,Ventricular trigeminy
+214,353.472,542.161,188.689,N,Normal sinus rhythm
+214,542.161,549.997,7.836,T,Ventricular trigeminy
+214,549.997,645.975,95.978,N,Normal sinus rhythm
+214,645.975,656.05,10.075,T,Ventricular trigeminy
+214,656.05,837.483,181.433,N,Normal sinus rhythm
+214,837.483,839.75,2.267,VT,Ventricular tachycardia
+214,839.75,1107.967,268.217,N,Normal sinus rhythm
+214,1107.967,1113.75,5.783,T,Ventricular trigeminy
+214,1113.75,1253.419,139.669,N,Normal sinus rhythm
+214,1253.419,1258.994,5.575,T,Ventricular trigeminy
+214,1258.994,1270.083,11.089,N,Normal sinus rhythm
+214,1270.083,1275.3,5.217,T,Ventricular trigeminy
+214,1275.3,1575.783,300.483,N,Normal sinus rhythm
+214,1575.783,1581.203,5.419,T,Ventricular trigeminy
+214,1581.203,1796.636,215.433,N,Normal sinus rhythm
+214,1796.636,1801.842,5.206,T,Ventricular trigeminy
+214,1801.842,1805.556,3.714,N,Normal sinus rhythm
+215,0.114,179.203,179.089,N,Normal sinus rhythm
+215,179.203,180.317,1.114,VT,Ventricular tachycardia
+215,180.317,1230.992,1050.675,N,Normal sinus rhythm
+215,1230.992,1232.147,1.156,VT,Ventricular tachycardia
+215,1232.147,1805.556,573.408,N,Normal sinus rhythm
+217,0.283,86.475,86.192,P,Paced rhythm
+217,86.475,91.828,5.353,B,Ventricular bigeminy
+217,91.828,186.742,94.914,P,Paced rhythm
+217,186.742,188.794,2.053,AFIB,Atrial fibrillation
+217,188.794,262.106,73.311,P,Paced rhythm
+217,262.106,266.603,4.497,AFIB,Atrial fibrillation
+217,266.603,293.497,26.894,P,Paced rhythm
+217,293.497,297.294,3.797,B,Ventricular bigeminy
+217,297.294,409.95,112.656,P,Paced rhythm
+217,409.95,415.908,5.958,B,Ventricular bigeminy
+217,415.908,430.389,14.481,P,Paced rhythm
+217,430.389,432.147,1.758,VT,Ventricular tachycardia
+217,432.147,437.656,5.508,P,Paced rhythm
+217,437.656,440.881,3.225,AFIB,Atrial fibrillation
+217,440.881,460.147,19.267,P,Paced rhythm
+217,460.147,464.008,3.861,AFIB,Atrial fibrillation
+217,464.008,476.403,12.394,P,Paced rhythm
+217,476.403,478.947,2.544,AFIB,Atrial fibrillation
+217,478.947,595.903,116.956,P,Paced rhythm
+217,595.903,599.842,3.939,B,Ventricular bigeminy
+217,599.842,703.972,104.131,P,Paced rhythm
+217,703.972,707.817,3.844,B,Ventricular bigeminy
+217,707.817,748.878,41.061,P,Paced rhythm
+217,748.878,754.358,5.481,B,Ventricular bigeminy
+217,754.358,790.686,36.328,P,Paced rhythm
+217,790.686,803.986,13.3,AFIB,Atrial fibrillation
+217,803.986,807.272,3.286,P,Paced rhythm
+217,807.272,820.272,13.0,AFIB,Atrial fibrillation
+217,820.272,829.869,9.597,P,Paced rhythm
+217,829.869,834.939,5.069,AFIB,Atrial fibrillation
+217,834.939,838.786,3.847,B,Ventricular bigeminy
+217,838.786,848.992,10.206,AFIB,Atrial fibrillation
+217,848.992,853.597,4.606,P,Paced rhythm
+217,853.597,859.311,5.714,AFIB,Atrial fibrillation
+217,859.311,863.478,4.167,P,Paced rhythm
+217,863.478,869.033,5.556,B,Ventricular bigeminy
+217,869.033,879.217,10.183,P,Paced rhythm
+217,879.217,892.567,13.35,AFIB,Atrial fibrillation
+217,892.567,907.069,14.503,P,Paced rhythm
+217,907.069,918.383,11.314,AFIB,Atrial fibrillation
+217,918.383,924.731,6.347,P,Paced rhythm
+217,924.731,948.244,23.514,AFIB,Atrial fibrillation
+217,948.244,950.753,2.508,P,Paced rhythm
+217,950.753,960.953,10.2,AFIB,Atrial fibrillation
+217,960.953,965.461,4.508,P,Paced rhythm
+217,965.461,972.075,6.614,AFIB,Atrial fibrillation
+217,972.075,974.633,2.558,P,Paced rhythm
+217,974.633,1024.322,49.689,AFIB,Atrial fibrillation
+217,1024.322,1030.15,5.828,P,Paced rhythm
+217,1030.15,1047.106,16.956,AFIB,Atrial fibrillation
+217,1047.106,1050.347,3.242,P,Paced rhythm
+217,1050.347,1054.047,3.7,AFIB,Atrial fibrillation
+217,1054.047,1058.097,4.05,P,Paced rhythm
+217,1058.097,1074.092,15.994,AFIB,Atrial fibrillation
+217,1074.092,1086.317,12.225,P,Paced rhythm
+217,1086.317,1088.628,2.311,AFIB,Atrial fibrillation
+217,1088.628,1091.161,2.533,P,Paced rhythm
+217,1091.161,1098.558,7.397,AFIB,Atrial fibrillation
+217,1098.558,1199.844,101.286,P,Paced rhythm
+217,1199.844,1203.022,3.178,AFIB,Atrial fibrillation
+217,1203.022,1272.031,69.008,P,Paced rhythm
+217,1272.031,1275.931,3.9,AFIB,Atrial fibrillation
+217,1275.931,1344.425,68.494,P,Paced rhythm
+217,1344.425,1365.272,20.847,AFIB,Atrial fibrillation
+217,1365.272,1399.653,34.381,P,Paced rhythm
+217,1399.653,1403.45,3.797,B,Ventricular bigeminy
+217,1403.45,1805.556,402.106,P,Paced rhythm
+219,0.522,91.997,91.475,AFIB,Atrial fibrillation
+219,91.997,101.742,9.744,T,Ventricular trigeminy
+219,101.742,303.311,201.569,AFIB,Atrial fibrillation
+219,303.311,326.664,23.353,N,Normal sinus rhythm
+219,326.664,835.603,508.939,AFIB,Atrial fibrillation
+219,835.603,853.261,17.658,N,Normal sinus rhythm
+219,853.261,893.617,40.356,AFIB,Atrial fibrillation
+219,893.617,907.264,13.647,N,Normal sinus rhythm
+219,907.264,919.969,12.706,AFIB,Atrial fibrillation
+219,919.969,942.636,22.667,N,Normal sinus rhythm
+219,942.636,944.997,2.361,AFIB,Atrial fibrillation
+219,944.997,1048.958,103.961,N,Normal sinus rhythm
+219,1048.958,1058.872,9.914,AFIB,Atrial fibrillation
+219,1058.872,1115.897,57.025,N,Normal sinus rhythm
+219,1115.897,1147.683,31.786,AFIB,Atrial fibrillation
+219,1147.683,1215.969,68.286,N,Normal sinus rhythm
+219,1215.969,1219.725,3.756,B,Ventricular bigeminy
+219,1219.725,1336.075,116.35,AFIB,Atrial fibrillation
+219,1336.075,1390.322,54.247,N,Normal sinus rhythm
+219,1390.322,1394.3,3.978,B,Ventricular bigeminy
+219,1394.3,1805.556,411.256,AFIB,Atrial fibrillation
+220,0.0,408.231,408.231,N,Normal sinus rhythm
+220,408.231,410.178,1.947,SVTA,Supraventricular tachyarrhythmia
+220,410.178,411.653,1.475,N,Normal sinus rhythm
+220,411.653,413.139,1.486,SVTA,Supraventricular tachyarrhythmia
+220,413.139,415.364,2.225,N,Normal sinus rhythm
+220,415.364,417.406,2.042,SVTA,Supraventricular tachyarrhythmia
+220,417.406,418.892,1.486,N,Normal sinus rhythm
+220,418.892,420.747,1.856,SVTA,Supraventricular tachyarrhythmia
+220,420.747,431.039,10.292,N,Normal sinus rhythm
+220,431.039,433.294,2.256,SVTA,Supraventricular tachyarrhythmia
+220,433.294,644.111,210.817,N,Normal sinus rhythm
+220,644.111,646.211,2.1,SVTA,Supraventricular tachyarrhythmia
+220,646.211,648.639,2.428,N,Normal sinus rhythm
+220,648.639,650.381,1.742,SVTA,Supraventricular tachyarrhythmia
+220,650.381,1234.219,583.839,N,Normal sinus rhythm
+220,1234.219,1236.544,2.325,SVTA,Supraventricular tachyarrhythmia
+220,1236.544,1805.556,569.011,N,Normal sinus rhythm
+221,0.078,288.811,288.733,AFIB,Atrial fibrillation
+221,288.811,294.136,5.325,T,Ventricular trigeminy
+221,294.136,401.222,107.086,AFIB,Atrial fibrillation
+221,401.222,406.161,4.939,T,Ventricular trigeminy
+221,406.161,545.653,139.492,AFIB,Atrial fibrillation
+221,545.653,550.6,4.947,T,Ventricular trigeminy
+221,550.6,688.1,137.5,AFIB,Atrial fibrillation
+221,688.1,692.953,4.853,T,Ventricular trigeminy
+221,692.953,703.631,10.678,AFIB,Atrial fibrillation
+221,703.631,708.486,4.856,T,Ventricular trigeminy
+221,708.486,725.447,16.961,AFIB,Atrial fibrillation
+221,725.447,730.286,4.839,T,Ventricular trigeminy
+221,730.286,758.269,27.983,AFIB,Atrial fibrillation
+221,758.269,761.561,3.292,B,Ventricular bigeminy
+221,761.561,784.747,23.186,AFIB,Atrial fibrillation
+221,784.747,786.528,1.781,VT,Ventricular tachycardia
+221,786.528,841.764,55.236,AFIB,Atrial fibrillation
+221,841.764,843.483,1.719,VT,Ventricular tachycardia
+221,843.483,966.719,123.236,AFIB,Atrial fibrillation
+221,966.719,974.169,7.45,T,Ventricular trigeminy
+221,974.169,1013.2,39.031,AFIB,Atrial fibrillation
+221,1013.2,1018.114,4.914,T,Ventricular trigeminy
+221,1018.114,1805.556,787.442,AFIB,Atrial fibrillation
+222,0.047,543.836,543.789,N,Normal sinus rhythm
+222,543.836,547.711,3.875,AFIB,Atrial fibrillation
+222,547.711,554.197,6.486,NOD,Nodal (A-V junctional) rhythm
+222,554.197,571.528,17.331,N,Normal sinus rhythm
+222,571.528,573.953,2.425,AFIB,Atrial fibrillation
+222,573.953,584.269,10.317,AFL,Atrial flutter
+222,584.269,618.519,34.25,N,Normal sinus rhythm
+222,618.519,625.753,7.233,AB,Atrial bigeminy
+222,625.753,629.103,3.35,AFIB,Atrial fibrillation
+222,629.103,638.95,9.847,AFL,Atrial flutter
+222,638.95,647.828,8.878,NOD,Nodal (A-V junctional) rhythm
+222,647.828,674.244,26.417,N,Normal sinus rhythm
+222,674.244,687.828,13.583,AB,Atrial bigeminy
+222,687.828,695.881,8.053,N,Normal sinus rhythm
+222,695.881,698.358,2.478,AFIB,Atrial fibrillation
+222,698.358,705.269,6.911,AFL,Atrial flutter
+222,705.269,711.269,6.0,NOD,Nodal (A-V junctional) rhythm
+222,711.269,715.842,4.572,N,Normal sinus rhythm
+222,715.842,717.964,2.122,SVTA,Supraventricular tachyarrhythmia
+222,717.964,720.853,2.889,N,Normal sinus rhythm
+222,720.853,722.931,2.078,AFIB,Atrial fibrillation
+222,722.931,738.414,15.483,AFL,Atrial flutter
+222,738.414,740.781,2.367,N,Normal sinus rhythm
+222,740.781,754.719,13.939,NOD,Nodal (A-V junctional) rhythm
+222,754.719,760.303,5.583,AFL,Atrial flutter
+222,760.303,771.878,11.575,NOD,Nodal (A-V junctional) rhythm
+222,771.878,776.164,4.286,AFIB,Atrial fibrillation
+222,776.164,780.211,4.047,NOD,Nodal (A-V junctional) rhythm
+222,780.211,802.258,22.047,N,Normal sinus rhythm
+222,802.258,808.058,5.8,AFL,Atrial flutter
+222,808.058,814.208,6.15,NOD,Nodal (A-V junctional) rhythm
+222,814.208,828.472,14.264,N,Normal sinus rhythm
+222,828.472,829.781,1.308,AFIB,Atrial fibrillation
+222,829.781,832.775,2.994,AFL,Atrial flutter
+222,832.775,838.369,5.594,NOD,Nodal (A-V junctional) rhythm
+222,838.369,844.989,6.619,N,Normal sinus rhythm
+222,844.989,846.967,1.978,AFIB,Atrial fibrillation
+222,846.967,849.258,2.292,NOD,Nodal (A-V junctional) rhythm
+222,849.258,867.597,18.339,N,Normal sinus rhythm
+222,867.597,868.458,0.861,AFIB,Atrial fibrillation
+222,868.458,870.956,2.497,AFL,Atrial flutter
+222,870.956,879.492,8.536,NOD,Nodal (A-V junctional) rhythm
+222,879.492,880.692,1.2,AFIB,Atrial fibrillation
+222,880.692,886.792,6.1,AFL,Atrial flutter
+222,886.792,895.364,8.572,NOD,Nodal (A-V junctional) rhythm
+222,895.364,908.703,13.339,N,Normal sinus rhythm
+222,908.703,910.731,2.028,AFL,Atrial flutter
+222,910.731,925.058,14.328,N,Normal sinus rhythm
+222,925.058,936.736,11.678,AFL,Atrial flutter
+222,936.736,943.606,6.869,NOD,Nodal (A-V junctional) rhythm
+222,943.606,957.519,13.914,N,Normal sinus rhythm
+222,957.519,958.5,0.981,AFIB,Atrial fibrillation
+222,958.5,964.044,5.544,AFL,Atrial flutter
+222,964.044,969.381,5.336,NOD,Nodal (A-V junctional) rhythm
+222,969.381,980.444,11.064,AFIB,Atrial fibrillation
+222,980.444,990.5,10.056,AFL,Atrial flutter
+222,990.5,992.458,1.958,AFIB,Atrial fibrillation
+222,992.458,1007.692,15.233,AFL,Atrial flutter
+222,1007.692,1008.986,1.294,AFIB,Atrial fibrillation
+222,1008.986,1010.922,1.936,AFL,Atrial flutter
+222,1010.922,1036.519,25.597,AFIB,Atrial fibrillation
+222,1036.519,1042.539,6.019,AFL,Atrial flutter
+222,1042.539,1043.844,1.306,AFIB,Atrial fibrillation
+222,1043.844,1051.55,7.706,AFL,Atrial flutter
+222,1051.55,1063.05,11.5,AFIB,Atrial fibrillation
+222,1063.05,1075.825,12.775,AFL,Atrial flutter
+222,1075.825,1089.794,13.969,NOD,Nodal (A-V junctional) rhythm
+222,1089.794,1152.694,62.9,N,Normal sinus rhythm
+222,1152.694,1220.167,67.472,AB,Atrial bigeminy
+222,1220.167,1227.567,7.4,AFL,Atrial flutter
+222,1227.567,1240.228,12.661,NOD,Nodal (A-V junctional) rhythm
+222,1240.228,1244.85,4.622,AFL,Atrial flutter
+222,1244.85,1248.775,3.925,NOD,Nodal (A-V junctional) rhythm
+222,1248.775,1256.914,8.139,N,Normal sinus rhythm
+222,1256.914,1263.428,6.514,AFL,Atrial flutter
+222,1263.428,1276.053,12.625,NOD,Nodal (A-V junctional) rhythm
+222,1276.053,1281.333,5.281,AFL,Atrial flutter
+222,1281.333,1291.111,9.778,NOD,Nodal (A-V junctional) rhythm
+222,1291.111,1295.022,3.911,N,Normal sinus rhythm
+222,1295.022,1296.931,1.908,SVTA,Supraventricular tachyarrhythmia
+222,1296.931,1303.408,6.478,NOD,Nodal (A-V junctional) rhythm
+222,1303.408,1305.147,1.739,SVTA,Supraventricular tachyarrhythmia
+222,1305.147,1323.178,18.031,N,Normal sinus rhythm
+222,1323.178,1325.561,2.383,SVTA,Supraventricular tachyarrhythmia
+222,1325.561,1329.303,3.742,N,Normal sinus rhythm
+222,1329.303,1331.686,2.383,AFIB,Atrial fibrillation
+222,1331.686,1333.772,2.086,AFL,Atrial flutter
+222,1333.772,1336.944,3.172,NOD,Nodal (A-V junctional) rhythm
+222,1336.944,1341.292,4.347,N,Normal sinus rhythm
+222,1341.292,1346.022,4.731,AFL,Atrial flutter
+222,1346.022,1356.05,10.028,N,Normal sinus rhythm
+222,1356.05,1361.489,5.439,AFL,Atrial flutter
+222,1361.489,1371.425,9.936,NOD,Nodal (A-V junctional) rhythm
+222,1371.425,1373.117,1.692,AFIB,Atrial fibrillation
+222,1373.117,1377.264,4.147,AFL,Atrial flutter
+222,1377.264,1379.75,2.486,NOD,Nodal (A-V junctional) rhythm
+222,1379.75,1384.358,4.608,N,Normal sinus rhythm
+222,1384.358,1388.911,4.553,AFL,Atrial flutter
+222,1388.911,1399.558,10.647,N,Normal sinus rhythm
+222,1399.558,1401.722,2.164,AFL,Atrial flutter
+222,1401.722,1413.283,11.561,N,Normal sinus rhythm
+222,1413.283,1416.714,3.431,AFL,Atrial flutter
+222,1416.714,1418.906,2.192,NOD,Nodal (A-V junctional) rhythm
+222,1418.906,1436.092,17.186,N,Normal sinus rhythm
+222,1436.092,1437.706,1.614,AFL,Atrial flutter
+222,1437.706,1445.158,7.453,NOD,Nodal (A-V junctional) rhythm
+222,1445.158,1446.814,1.656,AFL,Atrial flutter
+222,1446.814,1451.372,4.558,N,Normal sinus rhythm
+222,1451.372,1454.933,3.561,AFL,Atrial flutter
+222,1454.933,1463.472,8.539,NOD,Nodal (A-V junctional) rhythm
+222,1463.472,1468.256,4.783,AFIB,Atrial fibrillation
+222,1468.256,1470.636,2.381,N,Normal sinus rhythm
+222,1470.636,1472.553,1.917,AFL,Atrial flutter
+222,1472.553,1480.3,7.747,NOD,Nodal (A-V junctional) rhythm
+222,1480.3,1485.478,5.178,AFL,Atrial flutter
+222,1485.478,1488.347,2.869,NOD,Nodal (A-V junctional) rhythm
+222,1488.347,1498.289,9.942,N,Normal sinus rhythm
+222,1498.289,1508.614,10.325,AFL,Atrial flutter
+222,1508.614,1512.792,4.178,NOD,Nodal (A-V junctional) rhythm
+222,1512.792,1535.303,22.511,N,Normal sinus rhythm
+222,1535.303,1545.831,10.528,AFL,Atrial flutter
+222,1545.831,1551.911,6.081,NOD,Nodal (A-V junctional) rhythm
+222,1551.911,1570.192,18.281,N,Normal sinus rhythm
+222,1570.192,1577.428,7.236,AFL,Atrial flutter
+222,1577.428,1584.15,6.722,NOD,Nodal (A-V junctional) rhythm
+222,1584.15,1586.181,2.031,N,Normal sinus rhythm
+222,1586.181,1588.342,2.161,AFL,Atrial flutter
+222,1588.342,1598.306,9.964,NOD,Nodal (A-V junctional) rhythm
+222,1598.306,1606.481,8.175,AFIB,Atrial fibrillation
+222,1606.481,1621.636,15.156,AFL,Atrial flutter
+222,1621.636,1624.694,3.058,AFIB,Atrial fibrillation
+222,1624.694,1653.792,29.097,AFL,Atrial flutter
+222,1653.792,1657.239,3.447,AFIB,Atrial fibrillation
+222,1657.239,1659.997,2.758,AFL,Atrial flutter
+222,1659.997,1662.617,2.619,AFIB,Atrial fibrillation
+222,1662.617,1805.556,142.939,AFL,Atrial flutter
+223,0.267,120.881,120.614,N,Normal sinus rhythm
+223,120.881,137.581,16.7,T,Ventricular trigeminy
+223,137.581,578.272,440.692,N,Normal sinus rhythm
+223,578.272,633.344,55.072,VT,Ventricular tachycardia
+223,633.344,732.511,99.167,N,Normal sinus rhythm
+223,732.511,747.394,14.883,B,Ventricular bigeminy
+223,747.394,749.211,1.817,VT,Ventricular tachycardia
+223,749.211,757.389,8.178,B,Ventricular bigeminy
+223,757.389,828.864,71.475,N,Normal sinus rhythm
+223,828.864,840.111,11.247,B,Ventricular bigeminy
+223,840.111,929.678,89.567,N,Normal sinus rhythm
+223,929.678,943.433,13.756,B,Ventricular bigeminy
+223,943.433,1013.189,69.756,N,Normal sinus rhythm
+223,1013.189,1015.278,2.089,VT,Ventricular tachycardia
+223,1015.278,1036.928,21.65,N,Normal sinus rhythm
+223,1036.928,1043.211,6.283,T,Ventricular trigeminy
+223,1043.211,1082.192,38.981,VT,Ventricular tachycardia
+223,1082.192,1292.072,209.881,N,Normal sinus rhythm
+223,1292.072,1442.161,150.089,B,Ventricular bigeminy
+223,1442.161,1444.45,2.289,VT,Ventricular tachycardia
+223,1444.45,1448.458,4.008,B,Ventricular bigeminy
+223,1448.458,1551.128,102.669,N,Normal sinus rhythm
+223,1551.128,1554.442,3.314,VT,Ventricular tachycardia
+223,1554.442,1569.464,15.022,T,Ventricular trigeminy
+223,1569.464,1654.772,85.308,N,Normal sinus rhythm
+223,1654.772,1657.067,2.294,VT,Ventricular tachycardia
+223,1657.067,1714.097,57.031,B,Ventricular bigeminy
+223,1714.097,1805.556,91.458,N,Normal sinus rhythm
+228,0.075,17.2,17.125,N,Normal sinus rhythm
+228,17.2,33.883,16.683,B,Ventricular bigeminy
+228,33.883,93.278,59.394,N,Normal sinus rhythm
+228,93.278,113.922,20.644,B,Ventricular bigeminy
+228,113.922,129.222,15.3,N,Normal sinus rhythm
+228,129.222,133.519,4.297,B,Ventricular bigeminy
+228,133.519,144.403,10.883,N,Normal sinus rhythm
+228,144.403,148.669,4.267,B,Ventricular bigeminy
+228,148.669,342.775,194.106,N,Normal sinus rhythm
+228,342.775,430.769,87.994,B,Ventricular bigeminy
+228,430.769,485.739,54.969,N,Normal sinus rhythm
+228,485.739,523.308,37.569,B,Ventricular bigeminy
+228,523.308,611.003,87.694,N,Normal sinus rhythm
+228,611.003,617.086,6.083,B,Ventricular bigeminy
+228,617.086,676.503,59.417,N,Normal sinus rhythm
+228,676.503,682.811,6.308,B,Ventricular bigeminy
+228,682.811,695.186,12.375,N,Normal sinus rhythm
+228,695.186,716.486,21.3,B,Ventricular bigeminy
+228,716.486,763.147,46.661,N,Normal sinus rhythm
+228,763.147,798.086,34.939,B,Ventricular bigeminy
+228,798.086,1028.389,230.303,N,Normal sinus rhythm
+228,1028.389,1032.875,4.486,B,Ventricular bigeminy
+228,1032.875,1290.161,257.286,N,Normal sinus rhythm
+228,1290.161,1294.856,4.694,B,Ventricular bigeminy
+228,1294.856,1306.869,12.014,N,Normal sinus rhythm
+228,1306.869,1311.733,4.864,B,Ventricular bigeminy
+228,1311.733,1327.256,15.522,N,Normal sinus rhythm
+228,1327.256,1331.642,4.386,B,Ventricular bigeminy
+228,1331.642,1404.433,72.792,N,Normal sinus rhythm
+228,1404.433,1461.867,57.433,B,Ventricular bigeminy
+228,1461.867,1604.858,142.992,N,Normal sinus rhythm
+228,1604.858,1609.381,4.522,B,Ventricular bigeminy
+228,1609.381,1613.942,4.561,N,Normal sinus rhythm
+228,1613.942,1623.686,9.744,B,Ventricular bigeminy
+228,1623.686,1677.356,53.669,N,Normal sinus rhythm
+228,1677.356,1681.744,4.389,B,Ventricular bigeminy
+228,1681.744,1694.894,13.15,N,Normal sinus rhythm
+228,1694.894,1704.45,9.556,B,Ventricular bigeminy
+228,1704.45,1781.969,77.519,N,Normal sinus rhythm
+228,1781.969,1786.125,4.156,B,Ventricular bigeminy
+228,1786.125,1805.556,19.431,N,Normal sinus rhythm
+230,0.083,4.292,4.208,N,Normal sinus rhythm
+230,4.292,15.461,11.169,PREX,Pre-excitation (WPW)
+230,15.461,26.361,10.9,N,Normal sinus rhythm
+230,26.361,30.967,4.606,PREX,Pre-excitation (WPW)
+230,30.967,36.436,5.469,N,Normal sinus rhythm
+230,36.436,42.6,6.164,PREX,Pre-excitation (WPW)
+230,42.6,115.1,72.5,N,Normal sinus rhythm
+230,115.1,117.519,2.419,PREX,Pre-excitation (WPW)
+230,117.519,131.875,14.356,N,Normal sinus rhythm
+230,131.875,148.194,16.319,PREX,Pre-excitation (WPW)
+230,148.194,148.969,0.775,N,Normal sinus rhythm
+230,148.969,149.778,0.808,PREX,Pre-excitation (WPW)
+230,149.778,153.542,3.764,N,Normal sinus rhythm
+230,153.542,160.364,6.822,PREX,Pre-excitation (WPW)
+230,160.364,161.208,0.844,N,Normal sinus rhythm
+230,161.208,165.086,3.878,PREX,Pre-excitation (WPW)
+230,165.086,174.081,8.994,N,Normal sinus rhythm
+230,174.081,179.544,5.464,PREX,Pre-excitation (WPW)
+230,179.544,180.267,0.722,N,Normal sinus rhythm
+230,180.267,181.511,1.244,PREX,Pre-excitation (WPW)
+230,181.511,188.072,6.561,N,Normal sinus rhythm
+230,188.072,188.831,0.758,PREX,Pre-excitation (WPW)
+230,188.831,212.931,24.1,N,Normal sinus rhythm
+230,212.931,228.644,15.714,PREX,Pre-excitation (WPW)
+230,228.644,232.719,4.075,N,Normal sinus rhythm
+230,232.719,236.797,4.078,PREX,Pre-excitation (WPW)
+230,236.797,237.519,0.722,N,Normal sinus rhythm
+230,237.519,241.736,4.217,PREX,Pre-excitation (WPW)
+230,241.736,244.492,2.756,N,Normal sinus rhythm
+230,244.492,255.144,10.653,PREX,Pre-excitation (WPW)
+230,255.144,267.325,12.181,N,Normal sinus rhythm
+230,267.325,268.983,1.658,PREX,Pre-excitation (WPW)
+230,268.983,271.017,2.033,N,Normal sinus rhythm
+230,271.017,326.772,55.756,PREX,Pre-excitation (WPW)
+230,326.772,327.692,0.919,N,Normal sinus rhythm
+230,327.692,332.364,4.672,PREX,Pre-excitation (WPW)
+230,332.364,333.489,1.125,N,Normal sinus rhythm
+230,333.489,356.314,22.825,PREX,Pre-excitation (WPW)
+230,356.314,359.892,3.578,N,Normal sinus rhythm
+230,359.892,363.161,3.269,PREX,Pre-excitation (WPW)
+230,363.161,368.697,5.536,N,Normal sinus rhythm
+230,368.697,386.586,17.889,PREX,Pre-excitation (WPW)
+230,386.586,391.114,4.528,N,Normal sinus rhythm
+230,391.114,408.211,17.097,PREX,Pre-excitation (WPW)
+230,408.211,410.281,2.069,N,Normal sinus rhythm
+230,410.281,412.994,2.714,PREX,Pre-excitation (WPW)
+230,412.994,414.836,1.842,N,Normal sinus rhythm
+230,414.836,417.653,2.817,PREX,Pre-excitation (WPW)
+230,417.653,418.558,0.906,N,Normal sinus rhythm
+230,418.558,421.106,2.547,PREX,Pre-excitation (WPW)
+230,421.106,423.922,2.817,N,Normal sinus rhythm
+230,423.922,431.481,7.558,PREX,Pre-excitation (WPW)
+230,431.481,435.069,3.589,N,Normal sinus rhythm
+230,435.069,437.594,2.525,PREX,Pre-excitation (WPW)
+230,437.594,451.631,14.036,N,Normal sinus rhythm
+230,451.631,454.297,2.667,PREX,Pre-excitation (WPW)
+230,454.297,455.2,0.903,N,Normal sinus rhythm
+230,455.2,460.972,5.772,PREX,Pre-excitation (WPW)
+230,460.972,461.883,0.911,N,Normal sinus rhythm
+230,461.883,463.606,1.722,PREX,Pre-excitation (WPW)
+230,463.606,464.503,0.897,N,Normal sinus rhythm
+230,464.503,468.692,4.189,PREX,Pre-excitation (WPW)
+230,468.692,470.603,1.911,N,Normal sinus rhythm
+230,470.603,473.158,2.556,PREX,Pre-excitation (WPW)
+230,473.158,474.961,1.803,N,Normal sinus rhythm
+230,474.961,477.572,2.611,PREX,Pre-excitation (WPW)
+230,477.572,478.564,0.992,N,Normal sinus rhythm
+230,478.564,483.075,4.511,PREX,Pre-excitation (WPW)
+230,483.075,485.758,2.683,N,Normal sinus rhythm
+230,485.758,492.275,6.517,PREX,Pre-excitation (WPW)
+230,492.275,493.161,0.886,N,Normal sinus rhythm
+230,493.161,495.714,2.553,PREX,Pre-excitation (WPW)
+230,495.714,499.597,3.883,N,Normal sinus rhythm
+230,499.597,503.903,4.306,PREX,Pre-excitation (WPW)
+230,503.903,505.947,2.044,N,Normal sinus rhythm
+230,505.947,509.561,3.614,PREX,Pre-excitation (WPW)
+230,509.561,527.3,17.739,N,Normal sinus rhythm
+230,527.3,534.414,7.114,PREX,Pre-excitation (WPW)
+230,534.414,536.564,2.15,N,Normal sinus rhythm
+230,536.564,540.178,3.614,PREX,Pre-excitation (WPW)
+230,540.178,541.203,1.025,N,Normal sinus rhythm
+230,541.203,543.981,2.778,PREX,Pre-excitation (WPW)
+230,543.981,553.028,9.047,N,Normal sinus rhythm
+230,553.028,563.483,10.456,PREX,Pre-excitation (WPW)
+230,563.483,566.361,2.878,N,Normal sinus rhythm
+230,566.361,567.942,1.581,PREX,Pre-excitation (WPW)
+230,567.942,577.406,9.464,N,Normal sinus rhythm
+230,577.406,584.703,7.297,PREX,Pre-excitation (WPW)
+230,584.703,588.5,3.797,N,Normal sinus rhythm
+230,588.5,590.289,1.789,PREX,Pre-excitation (WPW)
+230,590.289,599.958,9.669,N,Normal sinus rhythm
+230,599.958,614.419,14.461,PREX,Pre-excitation (WPW)
+230,614.419,616.264,1.844,N,Normal sinus rhythm
+230,616.264,617.956,1.692,PREX,Pre-excitation (WPW)
+230,617.956,627.628,9.672,N,Normal sinus rhythm
+230,627.628,633.903,6.275,PREX,Pre-excitation (WPW)
+230,633.903,639.419,5.517,N,Normal sinus rhythm
+230,639.419,641.219,1.8,PREX,Pre-excitation (WPW)
+230,641.219,642.097,0.878,N,Normal sinus rhythm
+230,642.097,643.681,1.583,PREX,Pre-excitation (WPW)
+230,643.681,655.289,11.608,N,Normal sinus rhythm
+230,655.289,657.139,1.85,PREX,Pre-excitation (WPW)
+230,657.139,658.936,1.797,N,Normal sinus rhythm
+230,658.936,660.644,1.708,PREX,Pre-excitation (WPW)
+230,660.644,662.567,1.922,N,Normal sinus rhythm
+230,662.567,666.983,4.417,PREX,Pre-excitation (WPW)
+230,666.983,667.908,0.925,N,Normal sinus rhythm
+230,667.908,670.483,2.575,PREX,Pre-excitation (WPW)
+230,670.483,689.136,18.653,N,Normal sinus rhythm
+230,689.136,690.981,1.844,PREX,Pre-excitation (WPW)
+230,690.981,691.95,0.969,N,Normal sinus rhythm
+230,691.95,696.517,4.567,PREX,Pre-excitation (WPW)
+230,696.517,697.456,0.939,N,Normal sinus rhythm
+230,697.456,703.05,5.594,PREX,Pre-excitation (WPW)
+230,703.05,708.3,5.25,N,Normal sinus rhythm
+230,708.3,710.986,2.686,PREX,Pre-excitation (WPW)
+230,710.986,754.294,43.308,N,Normal sinus rhythm
+230,754.294,757.117,2.822,PREX,Pre-excitation (WPW)
+230,757.117,761.372,4.256,N,Normal sinus rhythm
+230,761.372,765.022,3.65,PREX,Pre-excitation (WPW)
+230,765.022,794.092,29.069,N,Normal sinus rhythm
+230,794.092,795.806,1.714,PREX,Pre-excitation (WPW)
+230,795.806,864.794,68.989,N,Normal sinus rhythm
+230,864.794,867.547,2.753,PREX,Pre-excitation (WPW)
+230,867.547,868.514,0.967,N,Normal sinus rhythm
+230,868.514,874.572,6.058,PREX,Pre-excitation (WPW)
+230,874.572,875.55,0.978,N,Normal sinus rhythm
+230,875.55,877.367,1.817,PREX,Pre-excitation (WPW)
+230,877.367,878.978,1.611,N,Normal sinus rhythm
+230,878.978,883.167,4.189,PREX,Pre-excitation (WPW)
+230,883.167,884.964,1.797,N,Normal sinus rhythm
+230,884.964,886.717,1.753,PREX,Pre-excitation (WPW)
+230,886.717,887.55,0.833,N,Normal sinus rhythm
+230,887.55,889.211,1.661,PREX,Pre-excitation (WPW)
+230,889.211,897.478,8.267,N,Normal sinus rhythm
+230,897.478,903.786,6.308,PREX,Pre-excitation (WPW)
+230,903.786,910.783,6.997,N,Normal sinus rhythm
+230,910.783,913.294,2.511,PREX,Pre-excitation (WPW)
+230,913.294,915.008,1.714,N,Normal sinus rhythm
+230,915.008,918.397,3.389,PREX,Pre-excitation (WPW)
+230,918.397,920.197,1.8,N,Normal sinus rhythm
+230,920.197,928.367,8.169,PREX,Pre-excitation (WPW)
+230,928.367,929.261,0.894,N,Normal sinus rhythm
+230,929.261,930.075,0.814,PREX,Pre-excitation (WPW)
+230,930.075,942.644,12.569,N,Normal sinus rhythm
+230,942.644,946.319,3.675,PREX,Pre-excitation (WPW)
+230,946.319,956.556,10.236,N,Normal sinus rhythm
+230,956.556,959.328,2.772,PREX,Pre-excitation (WPW)
+230,959.328,969.514,10.186,N,Normal sinus rhythm
+230,969.514,972.922,3.408,PREX,Pre-excitation (WPW)
+230,972.922,1004.683,31.761,N,Normal sinus rhythm
+230,1004.683,1010.328,5.644,PREX,Pre-excitation (WPW)
+230,1010.328,1026.825,16.497,N,Normal sinus rhythm
+230,1026.825,1036.519,9.694,PREX,Pre-excitation (WPW)
+230,1036.519,1038.217,1.697,N,Normal sinus rhythm
+230,1038.217,1040.669,2.453,PREX,Pre-excitation (WPW)
+230,1040.669,1043.906,3.236,N,Normal sinus rhythm
+230,1043.906,1058.258,14.353,PREX,Pre-excitation (WPW)
+230,1058.258,1059.147,0.889,N,Normal sinus rhythm
+230,1059.147,1060.908,1.761,PREX,Pre-excitation (WPW)
+230,1060.908,1062.675,1.767,N,Normal sinus rhythm
+230,1062.675,1065.386,2.711,PREX,Pre-excitation (WPW)
+230,1065.386,1068.814,3.428,N,Normal sinus rhythm
+230,1068.814,1072.078,3.264,PREX,Pre-excitation (WPW)
+230,1072.078,1073.094,1.017,N,Normal sinus rhythm
+230,1073.094,1078.367,5.272,PREX,Pre-excitation (WPW)
+230,1078.367,1080.178,1.811,N,Normal sinus rhythm
+230,1080.178,1082.008,1.831,PREX,Pre-excitation (WPW)
+230,1082.008,1093.531,11.522,N,Normal sinus rhythm
+230,1093.531,1100.756,7.225,PREX,Pre-excitation (WPW)
+230,1100.756,1137.025,36.269,N,Normal sinus rhythm
+230,1137.025,1150.192,13.167,PREX,Pre-excitation (WPW)
+230,1150.192,1150.967,0.775,N,Normal sinus rhythm
+230,1150.967,1153.675,2.708,PREX,Pre-excitation (WPW)
+230,1153.675,1156.433,2.758,N,Normal sinus rhythm
+230,1156.433,1158.469,2.036,PREX,Pre-excitation (WPW)
+230,1158.469,1168.958,10.489,N,Normal sinus rhythm
+230,1168.958,1173.878,4.919,PREX,Pre-excitation (WPW)
+230,1173.878,1195.669,21.792,N,Normal sinus rhythm
+230,1195.669,1199.397,3.728,PREX,Pre-excitation (WPW)
+230,1199.397,1411.675,212.278,N,Normal sinus rhythm
+230,1411.675,1421.178,9.503,PREX,Pre-excitation (WPW)
+230,1421.178,1424.725,3.547,N,Normal sinus rhythm
+230,1424.725,1432.647,7.922,PREX,Pre-excitation (WPW)
+230,1432.647,1433.494,0.847,N,Normal sinus rhythm
+230,1433.494,1437.753,4.258,PREX,Pre-excitation (WPW)
+230,1437.753,1439.297,1.544,N,Normal sinus rhythm
+230,1439.297,1450.356,11.058,PREX,Pre-excitation (WPW)
+230,1450.356,1457.869,7.514,N,Normal sinus rhythm
+230,1457.869,1459.372,1.503,PREX,Pre-excitation (WPW)
+230,1459.372,1460.133,0.761,N,Normal sinus rhythm
+230,1460.133,1562.253,102.119,PREX,Pre-excitation (WPW)
+230,1562.253,1575.222,12.969,N,Normal sinus rhythm
+230,1575.222,1605.331,30.108,PREX,Pre-excitation (WPW)
+230,1605.331,1641.383,36.053,N,Normal sinus rhythm
+230,1641.383,1652.961,11.578,PREX,Pre-excitation (WPW)
+230,1652.961,1655.242,2.281,N,Normal sinus rhythm
+230,1655.242,1656.708,1.467,PREX,Pre-excitation (WPW)
+230,1656.708,1661.028,4.319,N,Normal sinus rhythm
+230,1661.028,1664.686,3.658,PREX,Pre-excitation (WPW)
+230,1664.686,1698.833,34.147,N,Normal sinus rhythm
+230,1698.833,1703.661,4.828,PREX,Pre-excitation (WPW)
+230,1703.661,1748.681,45.019,N,Normal sinus rhythm
+230,1748.681,1765.75,17.069,PREX,Pre-excitation (WPW)
+230,1765.75,1766.575,0.825,N,Normal sinus rhythm
+230,1766.575,1801.539,34.964,PREX,Pre-excitation (WPW)
+230,1801.539,1805.556,4.017,N,Normal sinus rhythm
+231,0.158,97.617,97.458,N,Normal sinus rhythm
+231,97.617,148.958,51.342,BII,2° heart block
+231,148.958,333.561,184.603,N,Normal sinus rhythm
+231,333.561,562.047,228.486,BII,2° heart block
+231,562.047,799.836,237.789,N,Normal sinus rhythm
+231,799.836,1044.236,244.4,BII,2° heart block
+231,1044.236,1205.153,160.917,N,Normal sinus rhythm
+231,1205.153,1245.625,40.472,BII,2° heart block
+231,1245.625,1274.467,28.842,N,Normal sinus rhythm
+231,1274.467,1409.569,135.103,BII,2° heart block
+231,1409.569,1805.556,395.986,N,Normal sinus rhythm
+232,0.211,1805.556,1805.344,SBR,Sinus bradycardia
+233,0.008,27.564,27.556,N,Normal sinus rhythm
+233,27.564,29.381,1.817,VT,Ventricular tachycardia
+233,29.381,78.372,48.992,N,Normal sinus rhythm
+233,78.372,82.169,3.797,T,Ventricular trigeminy
+233,82.169,123.953,41.783,N,Normal sinus rhythm
+233,123.953,128.103,4.15,B,Ventricular bigeminy
+233,128.103,132.089,3.986,N,Normal sinus rhythm
+233,132.089,136.108,4.019,B,Ventricular bigeminy
+233,136.108,139.581,3.472,N,Normal sinus rhythm
+233,139.581,143.694,4.114,B,Ventricular bigeminy
+233,143.694,144.844,1.15,N,Normal sinus rhythm
+233,144.844,150.708,5.864,B,Ventricular bigeminy
+233,150.708,154.864,4.156,N,Normal sinus rhythm
+233,154.864,157.775,2.911,B,Ventricular bigeminy
+233,157.775,161.878,4.103,N,Normal sinus rhythm
+233,161.878,166.053,4.175,B,Ventricular bigeminy
+233,166.053,213.419,47.367,N,Normal sinus rhythm
+233,213.419,216.375,2.956,B,Ventricular bigeminy
+233,216.375,303.85,87.475,N,Normal sinus rhythm
+233,303.85,308.069,4.219,B,Ventricular bigeminy
+233,308.069,313.458,5.389,N,Normal sinus rhythm
+233,313.458,317.703,4.244,B,Ventricular bigeminy
+233,317.703,587.75,270.047,N,Normal sinus rhythm
+233,587.75,589.583,1.833,VT,Ventricular tachycardia
+233,589.583,629.781,40.197,N,Normal sinus rhythm
+233,629.781,633.9,4.119,B,Ventricular bigeminy
+233,633.9,678.222,44.322,N,Normal sinus rhythm
+233,678.222,682.319,4.097,B,Ventricular bigeminy
+233,682.319,683.436,1.117,N,Normal sinus rhythm
+233,683.436,687.569,4.133,B,Ventricular bigeminy
+233,687.569,688.708,1.139,N,Normal sinus rhythm
+233,688.708,692.761,4.053,B,Ventricular bigeminy
+233,692.761,811.833,119.072,N,Normal sinus rhythm
+233,811.833,814.786,2.953,B,Ventricular bigeminy
+233,814.786,832.867,18.081,N,Normal sinus rhythm
+233,832.867,835.806,2.939,B,Ventricular bigeminy
+233,835.806,847.592,11.786,N,Normal sinus rhythm
+233,847.592,852.736,5.144,B,Ventricular bigeminy
+233,852.736,853.889,1.153,N,Normal sinus rhythm
+233,853.889,856.808,2.919,B,Ventricular bigeminy
+233,856.808,860.283,3.475,N,Normal sinus rhythm
+233,860.283,864.417,4.133,B,Ventricular bigeminy
+233,864.417,868.511,4.094,N,Normal sinus rhythm
+233,868.511,871.45,2.939,B,Ventricular bigeminy
+233,871.45,875.592,4.142,N,Normal sinus rhythm
+233,875.592,879.728,4.136,B,Ventricular bigeminy
+233,879.728,998.631,118.903,N,Normal sinus rhythm
+233,998.631,1001.597,2.967,B,Ventricular bigeminy
+233,1001.597,1105.753,104.156,N,Normal sinus rhythm
+233,1105.753,1108.669,2.917,B,Ventricular bigeminy
+233,1108.669,1173.036,64.367,N,Normal sinus rhythm
+233,1173.036,1175.95,2.914,B,Ventricular bigeminy
+233,1175.95,1348.175,172.225,N,Normal sinus rhythm
+233,1348.175,1349.975,1.8,VT,Ventricular tachycardia
+233,1349.975,1352.111,2.136,N,Normal sinus rhythm
+233,1352.111,1353.95,1.839,VT,Ventricular tachycardia
+233,1353.95,1367.553,13.603,N,Normal sinus rhythm
+233,1367.553,1369.347,1.794,VT,Ventricular tachycardia
+233,1369.347,1419.044,49.697,N,Normal sinus rhythm
+233,1419.044,1423.242,4.197,B,Ventricular bigeminy
+233,1423.242,1526.214,102.972,N,Normal sinus rhythm
+233,1526.214,1529.147,2.933,B,Ventricular bigeminy
+233,1529.147,1681.922,152.775,N,Normal sinus rhythm
+233,1681.922,1687.303,5.381,B,Ventricular bigeminy
+233,1687.303,1748.994,61.692,N,Normal sinus rhythm
+233,1748.994,1752.047,3.053,B,Ventricular bigeminy
+233,1752.047,1753.939,1.892,N,Normal sinus rhythm
+233,1753.939,1755.725,1.786,VT,Ventricular tachycardia
+233,1755.725,1790.219,34.494,N,Normal sinus rhythm
+233,1790.219,1795.481,5.261,B,Ventricular bigeminy
+233,1795.481,1805.556,10.075,N,Normal sinus rhythm
+234,0.144,845.625,845.481,N,Normal sinus rhythm
+234,845.625,871.589,25.964,SVTA,Supraventricular tachyarrhythmia
+234,871.589,1805.556,933.967,N,Normal sinus rhythm

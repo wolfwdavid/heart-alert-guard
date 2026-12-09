@@ -1,0 +1,7 @@
+.env
+log.jsonl
+public_url.txt
+__pycache__/
+data/about.txt
+data/records.csv
+data/labels_key.csv
